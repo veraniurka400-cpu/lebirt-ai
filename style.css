@@ -17,3 +17,28 @@
 @media(max-width:760px){.more-actions{grid-template-columns:1fr}.more-chat-list{max-height:38vh}#micButton{min-width:88px;padding:0 7px;font-size:10px}.top-actions #stopSpeechButton{font-size:10px;padding:7px}}
 /* LEBIRT AI ULTIMATE */
 .brand-mark{font-size:16px;letter-spacing:-1px}.install-banner{display:none;position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:50;background:#183b2a;border:1px solid #367b54;border-radius:14px;padding:9px 12px;gap:10px;align-items:center;box-shadow:0 8px 30px #0008;font-size:12px;max-width:calc(100vw - 20px)}.install-banner.show{display:flex}.install-banner button{border:0;border-radius:8px;padding:7px 10px;background:var(--accent);color:#062014;font-weight:800}.install-banner #dismissInstall{background:transparent;color:white;font-size:18px;padding:2px 6px}.editor-modal{width:min(850px,100%)}#htmlCode{width:100%;min-height:210px;resize:vertical;background:#06110c;color:#e2f9eb;border:1px solid var(--line);border-radius:12px;padding:12px;font:13px/1.5 ui-monospace,monospace}.editor-modal iframe{width:100%;height:260px;background:white;border:1px solid var(--line);border-radius:12px;margin-top:14px}.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.plan-grid article{padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}.plan-grid b{color:var(--accent2);font-size:17px}.plan-grid p{font-size:12px;line-height:1.5;color:var(--muted)}.plan-grid small{font-size:10px;color:var(--muted)}#writeModeButton.selected{background:var(--accent);color:#062014}@media(max-width:600px){.plan-grid{grid-template-columns:1fr}.install-banner{font-size:10px}}
+
+/* V6 — dark ChatGPT-inspired theme with LEBIRT green accents */
+:root{--bg:#090a0d;--gradient:#11141a;--accent:#20c77a;--panel:rgba(25,27,32,.94);--blur:14px}
+body{background:radial-gradient(ellipse at 15% 0%,rgba(32,199,122,.075),transparent 34%),linear-gradient(145deg,#090a0d,#101217 58%,#0b0d11)!important;color:#eceef2}
+.sidebar{background:#101115!important;border-right:1px solid #252830!important}
+.topbar{background:rgba(13,14,18,.88)!important;border-bottom:1px solid #252830!important;backdrop-filter:blur(14px)}
+.brand-mark{background:linear-gradient(135deg,#20c77a,#087d4b)!important;color:#06130c!important}
+.brand strong span,.welcome h1 span{color:var(--accent)!important}
+.primary,.send{background:var(--accent)!important;color:#06130c!important;border-color:transparent!important}
+.ghost,.nav-item,.suggestion,.chat-item,.attach,.mic-inline{background:#191b21!important;border-color:#2b2e37!important;color:#e5e7eb!important}
+.ghost:hover,.nav-item:hover,.suggestion:hover,.chat-item:hover{background:#22252d!important;border-color:rgba(32,199,122,.45)!important}
+input,textarea,select{background:#15171d!important;color:#f2f3f5!important;border-color:#30333d!important}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)!important;box-shadow:0 0 0 3px rgba(32,199,122,.12)!important;outline:none}
+.composer{background:#17191f!important;border:1px solid #30333d!important;box-shadow:0 14px 45px rgba(0,0,0,.24)}
+.composer:focus-within{border-color:rgba(32,199,122,.65)!important}
+.composer-wrap{background:linear-gradient(transparent,#0b0d11 24%)!important}
+.modal{background:#15171d!important;color:#eceef2!important;border:1px solid #30333d!important;box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.modal-backdrop{background:rgba(0,0,0,.68)!important;backdrop-filter:blur(8px)}
+.modal-head{border-bottom-color:#2b2e37!important}.close{color:#d9dce2!important}
+.eyebrow,.side-label,.composer-foot,.privacy small,.profile small{color:#9298a4!important}
+.privacy,.profile{border-color:#2b2e37!important}.privacy-dot,.online-dot{background:var(--accent)!important}
+.orb{background:radial-gradient(circle at 35% 25%,#29df91,#087d4b 68%,#06452c)!important;box-shadow:0 0 65px rgba(32,199,122,.18)!important}
+.suggestion small{color:#a4a9b3!important}.status,.notice{background:#1b2022!important;border-color:#34433b!important;color:#cbd5ce!important}
+button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:2px}
+@media(max-width:760px){.sidebar{background:#101115!important}.topbar{background:#0d0e12!important}.composer-wrap{background:linear-gradient(transparent,#0b0d11 18%)!important}}
