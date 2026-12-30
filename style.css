@@ -67,3 +67,10 @@ button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:2p
 
 /* Fix móvil: permitir desplazarse por todo el menú lateral */
 @media(max-width:760px){.sidebar{height:100dvh;overflow-y:auto;overscroll-behavior:contain;padding-bottom:28px}.side-bottom{margin-top:18px;padding-bottom:8px}#openMCP{display:flex;align-items:center;gap:10px;min-height:46px}}
+
+/* Navegación móvil reforzada: cierre y MCP siempre visibles al abrir */
+@media(max-width:760px){
+ .sidebar{height:100dvh!important;max-height:100dvh;overflow-y:auto!important;overscroll-behavior:contain;padding-top:14px!important;padding-bottom:30px!important}
+ .sidebar-close{display:flex!important;position:sticky;top:0;z-index:5;align-self:flex-end;min-height:44px;margin:0 0 8px auto;padding:10px 14px;background:#252832!important;border:1px solid #687080!important;color:#fff!important;font-weight:700}
+ .mcp-entry{display:flex!important;align-items:center;gap:10px;min-height:48px;border:1px solid var(--accent)!important;background:#14251d!important;color:#eafff2!important;font-weight:700}
+}
