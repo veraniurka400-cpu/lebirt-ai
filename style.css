@@ -64,3 +64,6 @@ button:focus-visible{outline:2px solid var(--accent)!important;outline-offset:2p
  .mcp-modal{max-height:92dvh;padding:16px}
  .row-actions{flex-direction:column}
 }
+
+/* Fix móvil: permitir desplazarse por todo el menú lateral */
+@media(max-width:760px){.sidebar{height:100dvh;overflow-y:auto;overscroll-behavior:contain;padding-bottom:28px}.side-bottom{margin-top:18px;padding-bottom:8px}#openMCP{display:flex;align-items:center;gap:10px;min-height:46px}}
