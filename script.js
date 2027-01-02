@@ -77,6 +77,6 @@ $('floatClose').onclick=()=>$('floatPanel').hidden=true;
 $('floatAttach').onclick=()=>$('imageInput').click();
 $('floatSend').onclick=()=>{const q=$('floatPrompt').value.trim();if(!q)return;$('prompt').value=q;$('floatPrompt').value='';resizePrompt();$('floatPanel').hidden=true;$('composer').requestSubmit()};
 $('floatPrompt').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('floatSend').click()}});
-$('openFilePicker').onclick=()=>$('imageInput').click();
+$('openFileStudio').onclick=()=>modal('fileStudioModal');\n$('openFilePicker').onclick=()=>{$('fileStudioModal').classList.remove('open');$('imageInput').click()};
 $('downloadGeneratedFile').onclick=()=>{const name=safeFileName($('generatedFileName').value||'mi-archivo.txt');downloadBlob(name,$('generatedFileContent').value,'application/octet-stream')};
 \nloadAll();
